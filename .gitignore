@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.Python
+
+# Environment / secrets
+.env
+.streamlit/secrets.toml
+
+# Kaggle credentials (never commit these)
+kaggle.json
+
+# Raw data -- large, and redistribution is restricted by the Kaggle
+# competition rules. See README.md for download instructions.
+data/*.csv
+data/*.csv.zip
+data/*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
